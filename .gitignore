@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# 模型与大文件
+*.step
+*.stp
+*.stl
+*.3mf
+*.inp
+*.frd
+*.dat
+*.vtu
+*.vtk
+*.gcode
+*.nc
+*.zip
+*.tar.gz
+
+# 运行产物
+out/
+build/
+logs/
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 本地覆盖
+configs/opencode.json
+requirements.lock.txt
